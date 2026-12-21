@@ -128,5 +128,15 @@
     "place": "우주",
     "reason": "체력 소진",
     "finished_at": "2026-12-21T14:03:00+00:00"
+  },
+  {
+    "id": "db3d18db-9dc3-42f3-8b5a-eb4c67d4c9e6",
+    "name": "왕",
+    "character": "보라 우주소년",
+    "score": 3,
+    "stage": "초급",
+    "place": "학교",
+    "reason": "괴물에게 잡힘",
+    "finished_at": "2026-12-21T14:47:35+00:00"
   }
 ]
