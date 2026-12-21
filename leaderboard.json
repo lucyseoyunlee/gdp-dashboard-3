@@ -1,0 +1,132 @@
+[
+  {
+    "id": "ae4087ec-805d-427f-9526-6917de56f7be",
+    "name": "ㅇ",
+    "character": "고양이",
+    "score": 0,
+    "stage": "초급",
+    "place": "학교",
+    "reason": "괴물에게 잡힘",
+    "finished_at": "2026-12-21T12:03:27+00:00"
+  },
+  {
+    "id": "48dd0a90-a533-4660-a2cd-5bfe105956f2",
+    "name": "왕",
+    "character": "고양이",
+    "score": 0,
+    "stage": "초급",
+    "place": "학교",
+    "reason": "괴물에게 잡힘",
+    "finished_at": "2026-12-21T12:13:19+00:00"
+  },
+  {
+    "id": "36daf55f-5ac9-454b-88a2-398c3234c262",
+    "name": "왕",
+    "character": "고양이",
+    "score": 1,
+    "stage": "초급",
+    "place": "학교",
+    "reason": "괴물에게 잡힘",
+    "finished_at": "2026-12-21T12:13:54+00:00"
+  },
+  {
+    "id": "c6d9527c-82ab-47c1-b917-65eca1beca02",
+    "name": "히히",
+    "character": "토끼",
+    "score": 1,
+    "stage": "초급",
+    "place": "학교",
+    "reason": "괴물에게 잡힘",
+    "finished_at": "2026-12-21T12:23:24+00:00"
+  },
+  {
+    "id": "8408b9ec-fb79-4852-83f6-21aecb476c61",
+    "name": "잉",
+    "character": "고양이",
+    "score": 2,
+    "stage": "초급",
+    "place": "학교",
+    "reason": "체력 소진",
+    "finished_at": "2026-12-21T12:23:56+00:00"
+  },
+  {
+    "id": "31384202-3837-4d12-a9e4-fe3304ecbc97",
+    "name": "ㅇㅇ",
+    "character": "판다",
+    "score": 5,
+    "stage": "중급",
+    "place": "하늘",
+    "reason": "체력 소진",
+    "finished_at": "2026-12-21T12:24:42+00:00"
+  },
+  {
+    "id": "111b74f3-86a7-4fd9-8712-ecabf8416e86",
+    "name": "흠냐",
+    "character": "여우",
+    "score": 34,
+    "stage": "고급",
+    "place": "우주",
+    "reason": "체력 소진",
+    "finished_at": "2026-12-21T12:31:38+00:00"
+  },
+  {
+    "id": "09b38b00-e7bd-422d-963a-4693f14cd482",
+    "name": "와웅바웅",
+    "character": "판다",
+    "score": 31,
+    "stage": "고급",
+    "place": "우주",
+    "reason": "체력 소진",
+    "finished_at": "2026-12-21T12:33:06+00:00"
+  },
+  {
+    "id": "15e92ad4-820a-4d9a-9ac7-d3197e283825",
+    "name": "예ㅒ",
+    "character": "토끼",
+    "score": 76,
+    "stage": "고급",
+    "place": "우주",
+    "reason": "체력 소진",
+    "finished_at": "2026-12-21T12:36:10+00:00"
+  },
+  {
+    "id": "5d885e5b-1549-4ba3-a9ed-9399e3a21779",
+    "name": "예!",
+    "character": "여우",
+    "score": 20,
+    "stage": "고급",
+    "place": "우주",
+    "reason": "괴물에게 잡힘",
+    "finished_at": "2026-12-21T12:45:27+00:00"
+  },
+  {
+    "id": "199ec606-8cae-4163-bfed-54eed41a80c1",
+    "name": "키키",
+    "character": "토끼",
+    "score": 31,
+    "stage": "고급",
+    "place": "우주",
+    "reason": "체력 소진",
+    "finished_at": "2026-12-21T12:46:29+00:00"
+  },
+  {
+    "id": "7228f02a-f33f-447e-8d41-0027f3870f34",
+    "name": "넹면",
+    "character": "보라 우주소년",
+    "score": 28,
+    "stage": "고급",
+    "place": "우주",
+    "reason": "체력 소진",
+    "finished_at": "2026-12-21T13:11:26+00:00"
+  },
+  {
+    "id": "5cfaf54a-f02e-4012-a3d5-c827024b4c6f",
+    "name": "예",
+    "character": "노란 후드 탐험가",
+    "score": 17,
+    "stage": "고급",
+    "place": "우주",
+    "reason": "체력 소진",
+    "finished_at": "2026-12-21T14:03:00+00:00"
+  }
+]
